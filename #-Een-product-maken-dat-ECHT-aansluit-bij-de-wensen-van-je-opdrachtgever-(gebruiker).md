@@ -1,19 +1,20 @@
-# Een product maken dat **echt **aansluit bij de wensen van je opdrachtgever (gebruiker)
 
 martijn@fresk.digital
 
 Het juiste product maken
 
-Het proces achter et proces
-Wat heb ik nodig?
-Doelgroep
-Afspraken (alles)
-Concurrentie onderzoek
-Plan van aanpak
-Sitemap
-Schetsen
-Ontwerpen
-(agile)
+Het proces achter het proces
+* Wat heb ik nodig?
+* Wat is de doelgroep?
+* Welke afspraken heb je allemaal met de opdrachtgever? (Alle afspraken)
+* Wat is jouw concurrentie? Ga dat onderzoeken en analyseren.
+* Wat is jouw plan van aanpak? Hoe en waarmee ga je beginnen?
+* Hoe gaat jouw sitemap eruit zien?
+* Schetsen
+* Ontwerpen
+
+_Dit kan je eventueel Agile noemen. _
+https://scrumacademy.nl/blog/wat-is-agile-werken/
 
 Discover & strategise 
 Weten wat er is
