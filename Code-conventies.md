@@ -1,4 +1,4 @@
-## Daily Ckeck-out
+## Daily Check-out
 
 ## Beschrijf de 3 code conventies van vandaag en link naar voorbeelden van hoe jij ze toepast
 
