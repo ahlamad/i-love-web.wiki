@@ -4,6 +4,9 @@ https://ishadeed.com/article/handling-text-over-image-css/
 ### Z-index and stacking context:
 https://web.dev/learn/css/z-index
 
+### Writing mode CSS:
+https://www.w3schools.com/cssref/css3_pr_writing-mode.php
+
 ## Definitie Position
 
 
