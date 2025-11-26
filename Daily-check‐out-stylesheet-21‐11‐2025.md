@@ -7,7 +7,12 @@
 
 2. Benoem twee voorbeelden hoe je gebruik maakt van de cascade.
 
-   __
+   1. Hieronder zie je hoe ik geneste selectors gebruik binnen de class `header-bar`, geneste selectors maken stijlen specifieker en overschrijven de stijlen uit de stylesheet:
+https://github.com/ahlamad/look-and-feel-corporate-identity/blob/66529bd82e4ad3cd1790c1fc945a7f1c7411ab99/notifications.css#L28-L57
+
+
+   1. Hier probeer ik zo specifiek mogelijk een bepaalde svg en zijn kinderen aan te spreken in de section door pseudoclasses te gebruiken:
+https://github.com/ahlamad/look-and-feel-corporate-identity/blob/66529bd82e4ad3cd1790c1fc945a7f1c7411ab99/notifications.css#L68-L81
 
 ***
 
