@@ -5,9 +5,9 @@
 
 _De wet van **common region** legt uit dat wanneer elementen op een achtergrondvlak, binnen een kader of container zitten, dat ze dan gezien worden als een groep dat bij elkaar hoort. Zelfs als de proximity niet goed genoeg is kan een goede common region zorgen voor een groepering van elementen._
 
-Figma goed voorbeeld:
+Figma goed en slecht voorbeeld naast elkaar:
 
-Figma slecht voorbeeld:
+<img width="750" height="662" alt="image" src="https://github.com/user-attachments/assets/180f3ae5-3a87-4fa0-b800-5df3e2910c67" />
 
 **Dieper artikel over common region:**
 
@@ -20,9 +20,9 @@ Figma slecht voorbeeld:
 
 _De wet van **proximity** legt uit dat elementen die dicht bij elkaar staan automatisch gezien worden als een groep. De **spacing** is hier van belang om hiërarchie en relaties tussen elementen te tonen._
 
-Figma goed voorbeeld:
+Figma goed en slecht voorbeeld naast elkaar:
+> <img width="750" height="662" alt="image" src="https://github.com/user-attachments/assets/180f3ae5-3a87-4fa0-b800-5df3e2910c67" />
 
-Figma slecht voorbeeld:
 
 **Dieper artikel over proximity:**
 
