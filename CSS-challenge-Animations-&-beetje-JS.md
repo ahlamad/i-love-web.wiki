@@ -45,6 +45,9 @@ Animation JS
 * click
 * dblclick
  
+### Transform origin
+![Image (17)](https://github.com/user-attachments/assets/52c6880c-ba5c-4107-bc91-301d643259d3)
+
 
 ### Bronnen:
 [Animation properties](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/animation)
