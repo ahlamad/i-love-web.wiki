@@ -13,8 +13,10 @@ Het uitleggen van de user story en tegelijkertijd wat minder uitleg geven, dus m
 ### Hoe ging de tweede user test? Zijn daar nog verbeterpunten uitgekomen die je de volgende week gaat oppakken? Maak een lijst in het issue met wat je gaat aanpassen.
 De tweede usertest ging iets beter. Ik had de CSS van de instellingen pagina aangepast, hierdoor wist de tester dat hij gelijk op appearance moest klikken in tegenstelling tot de eerste test. Verder kwam een beetje hetzelfde eruit zoals de vorige test naast de tite die dit keer wel meeveranderde. De kleuren van de paragraaf bij prefers color scheme werkten niet meer hier wil ik volgende week ook achter aan (cascade probleem denk ik)
 
-Lijst in het issue met wat ga aanpassen:
-
+Lijst in het issue met wat ik ga aanpassen of al aangepast had na de eerste usertest:
+[User story issue
+](https://github.com/ahlamad/fix-the-flow-interactive-website/issues/1#issuecomment-3645727955)
 
 **Toevoegen:**
+
 Sprint 5 - Je hebt aan de hand van een testplan een user test gedaan, de testresultaten gebruikt voor een nieuwe versie, en opnieuw getest.
