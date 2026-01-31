@@ -7,6 +7,8 @@ https://github.com/ahlamad/all-human-accessible-website/commits/main/
 ### Ik weet van HTML wat elementen, tags en attributen zijn, en hoe ik mijn HTML kan valideren, en van CSS wat selectors, properties, values, units en combinators zijn.
 &#129299;
 ## HTML wat elementen, tags en attributen
+Hier zie je hoe ik verschillende HTML elementen gebruik 
+https://github.com/ahlamad/the-startup-responsive-interactive-website/blob/cefbf8a599e13007d40116bd7095aabf457e00d2/index.html#L155-L179
 
 ### Ik weet hoe ik Figma kan gebruiken om te variëren, hoe ik interactieve prototypes kan maken, en ik kan inschatten op welk moment ik verder ga in code.
 &#129299; 
