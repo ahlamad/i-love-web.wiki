@@ -2,7 +2,7 @@ Door een "/" te gebruiken.
 
 Voor wijzigingen in server.js
 
-In de terminal npm start command gebruiken.
+In de terminal control c command gebruiken.
 
 Nee 
 
