@@ -48,9 +48,16 @@ Als de gebruiker een typfout maakt in de URL kan je het beste gelijk een goede 4
 
 
 ## Wat heeft het driestappenplan te maken met server-side rendering en callbacks?
-De stappenplan kan je ook gebruiken bij het renderen. Je bedenkt eerst een URL waar je iets op wil laten zien. Als de gebruiker de URL bezoekt dan gaat er een HTTP request naar de server. Vervolgens als de gemaakte route bestaat, met behulp van `app.get` bijvoorbeeld, kan Exspress de bijbehorende callback functie uitvoeren.
+De stappenplan kan je ook gebruiken bij het renderen. 
+1. Je bedenkt eerst een URL waar je iets op wil laten zien. 
+1. Als de gebruiker de URL bezoekt dan gaat er een HTTP request naar de server. 
+1. Vervolgens als de gemaakte route bestaat, met behulp van `app.get` bijvoorbeeld, kan Express de bijbehorende callback functie uitvoeren.
 
-In deze callback kun je vervolgens server-side rendering doen met res.render(). De server genereert dan HTML en stuurt deze naar de browser, zodat de gebruiker de pagina kan zien.
+In deze callback kun je vervolgens **server-side rendering** doen met `res.render()`. **De server genereert dan HTML en stuurt deze naar de browser**, zodat de gebruiker de pagina kan zien.
+
+`Klik → event → functie`
+
+`URL → request → callback → render`
 
 ## Welke van de drie manieren van routes aanmaken heb je al gebruikt?
 
