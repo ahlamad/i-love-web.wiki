@@ -59,10 +59,21 @@ In deze callback kun je vervolgens **server-side rendering** doen met `res.rende
 
 `URL → request → callback → render`
 
+
 ## Welke van de drie manieren van routes aanmaken heb je al gebruikt?
+string paths en route parameters.
+
 
 ## Wat zou je in jouw project nog anders dan HTML als response kunnen sturen?
+1. De dynamische data van alle producten. 
+2. Een error response sturen van een simpele gemaakte foutpagina.
+3. Redirects maken bij formulieren met POST request, zodat de GET pagina wordt gerenderd na een refresh.
 
-## Wat moet een goede 404 pagina volgens jou bevatten
+
+## Wat moet een goede 404 pagina volgens jou bevatten?
+Een link naar de homepagina en zoekbalk.
+
 
 ## Welke bron ga je raadplegen om meer over regular expressions te leren?
+[Route paths](https://expressjs.com/en/guide/routing.html#route-paths-based-on-regular-expressions)
+[MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions)
