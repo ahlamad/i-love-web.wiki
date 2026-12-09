@@ -46,7 +46,7 @@ De browser kiest zelf zwarte of witte tekst die het best leesbaar is op een acht
 
 **Belangrijkste code:**
 ```css
-.kaart {
+.vakjes li {
   background: var(--bg);
   color: contrast-color(var(--bg));
 }
